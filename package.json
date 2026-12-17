@@ -1,0 +1,16 @@
+{
+  "name": "commandcode-openviking",
+  "version": "0.1.0",
+  "description": "OpenViking integration for Command Code: Agent Plugin (skills + MCP) and lifecycle mod hooks.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "verify": "node scripts/verify.mjs",
+    "setup": "node scripts/install.mjs",
+    "sync-upstream": "node scripts/sync-upstream.mjs"
+  }
+}

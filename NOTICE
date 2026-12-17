@@ -1,0 +1,22 @@
+Command Code integration for OpenViking
+Copyright (c) 2026 Jon Rogers
+
+This repository includes and adapts materials from OpenViking
+(https://github.com/volcengine/OpenViking), licensed under the Apache License,
+Version 2.0 where noted below:
+
+- src/runtime/lib/ and src/runtime/plugin.json
+  Source: examples/agent-hook-plugin/lib and examples/agent-hook-plugin/plugin.json
+  License: Apache-2.0 (see src/runtime/LICENSE-APACHE)
+
+- plugin/servers/, plugin/skills/, plugin/mcp.json, and plugin/LICENSE
+  Source: agent-plugins/ and examples/agent-hook-plugin/skills/
+  License: Apache-2.0 (see plugin/LICENSE)
+
+Copyright (c) 2026 Volcano Engine and the OpenViking contributors.
+
+See src/runtime/SOURCE.md for the vendored upstream commit and plugin version.
+
+Original code in this repository (the Command Code mod, host adapter, installer
+scripts, tests, and documentation) is licensed under the MIT License; see
+LICENSE.

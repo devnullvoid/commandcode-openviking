@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "openviking",
+  "version": "1.0.6",
+  "description": "OpenViking context for Command Code: Agent Skills plus the OpenViking MCP server. Automatic recall, capture, and URI guards are provided by the OpenViking Command Code mod.",
+  "author": {
+    "name": "Volcano Engine",
+    "url": "https://github.com/volcengine"
+  },
+  "homepage": "https://github.com/volcengine/OpenViking",
+  "repository": "https://github.com/volcengine/OpenViking",
+  "license": "Apache-2.0",
+  "keywords": [
+    "context",
+    "memory",
+    "long-term-memory",
+    "context-engine",
+    "semantic-search",
+    "mcp",
+    "openviking"
+  ]
+}
