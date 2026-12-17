@@ -130,4 +130,5 @@ See [NOTICE](NOTICE), `src/runtime/LICENSE-APACHE`, and `plugin/LICENSE`.
 ## Upstream contribution
 
 OpenViking's contribution rules and the suggested path for a possible upstream PR are documented
-in [docs/UPSTREAM.md](docs/UPSTREAM.md).
+in [docs/UPSTREAM.md](docs/UPSTREAM.md). The upstream tracking issue is
+[volcengine/OpenViking#9520](https://github.com/volcengine/OpenViking/issues/9520).

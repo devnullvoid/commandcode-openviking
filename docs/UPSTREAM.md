@@ -1,7 +1,11 @@
 # Upstreaming to OpenViking
 
 This note summarizes OpenViking's contribution rules (as of commit `b745f52`) and how this
-integration could be contributed upstream. No upstream issue or PR has been opened yet.
+integration could be contributed upstream.
+
+Tracking issue: https://github.com/volcengine/OpenViking/issues/9520
+
+No upstream PR has been opened yet.
 
 ## Findings from the contribution guide
 
